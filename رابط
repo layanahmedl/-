@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة التواصل</title>
+    <style>
+        body {
+            background-color: #ffd6e8; /* وردي فاتح */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            color: #ff1a75;
+            margin-bottom: 40px;
+        }
+
+        .button {
+            padding: 15px 30px;
+            margin: 10px;
+            border: none;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s;
+            color: white;
+            text-decoration: none;
+        }
+
+        .button:hover {
+            transform: scale(1.05);
+        }
+
+        .twitter {
+            background-color: #ff4da6; /* وردي غامق */
+        }
+
+        .telegram {
+            background-color: #ff99cc; /* وردي أفتح */
+        }
+    </style>
+</head>
+<body>
+    <h1>تواصل معنا</h1>
+    <a href="https://x.com/cmcimamu/status/1996887324135682162?s=46&t=TO8T8_EmUHz1zEz_kmz3TQ" class="button twitter" target="_blank">تويتر</a>
+    <a href="https://t.me/CMC_IMAMU" class="button telegram" target="_blank">تليجرام</a>
+</body>
+</html>
